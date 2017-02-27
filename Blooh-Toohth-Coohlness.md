@@ -1,0 +1,3 @@
+create a few classes to deal with the blue tooth stuff
+
+details to be added ...
